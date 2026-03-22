@@ -1,10 +1,13 @@
-AOS.init({
-    duration: 800,
-    once: true,
-    offset: 100,
-});
-
 document.addEventListener('DOMContentLoaded', () => {
+    // Initialize AOS inside DOMContentLoaded to ensure the library is ready
+    if (typeof AOS !== 'undefined') {
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+    }
+
     // Mobile menu toggle logic
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -35,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Handle Active Link States (Optional Enhancement)
+    // Handle Active Link States
     function setActiveLink(clickedLink, linkNodes) {
         linkNodes.forEach(link => {
             link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
@@ -68,10 +71,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const scrollToTopBtn = document.getElementById('scrollToTopBtn');
     
     window.addEventListener('scroll', () => {
-        if (window.scrollY > 300) {
-            scrollToTopBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
-        } else {
-            scrollToTopBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
+        if (scrollToTopBtn) {
+            if (window.scrollY > 300) {
+                scrollToTopBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
+            } else {
+                scrollToTopBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
+            }
         }
     });
 
