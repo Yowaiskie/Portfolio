@@ -1,0 +1,71 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: "class",
+  content: [
+    "./index.html",
+    "./js/**/*.{js,ts,jsx,tsx}"
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-surface-variant": "#c1c6d7",
+        "surface-variant": "#31353c",
+        "on-surface": "#dfe2eb",
+        "tertiary-container": "#9a7bff",
+        "on-primary-fixed": "#001f24",
+        "primary-fixed": "#9cf0ff",
+        "surface-container": "#1c2026",
+        "surface-container-lowest": "#0a0e14",
+        "surface-dim": "#10141a",
+        "tertiary-fixed": "#e8deff",
+        "on-tertiary-fixed": "#20005f",
+        "on-secondary-fixed": "#002117",
+        "surface-container-low": "#181c22",
+        "outline-variant": "#414754",
+        "surface-tint": "#00daf3",
+        "inverse-surface": "#dfe2eb",
+        "on-tertiary": "#370096",
+        "on-secondary-container": "#005e47",
+        "primary": "#00daf3",
+        "surface-container-highest": "#31353c",
+        "on-tertiary-fixed-variant": "#4f00d0",
+        "on-secondary-fixed-variant": "#00513d",
+        "surface-bright": "#353940",
+        "on-background": "#dfe2eb",
+        "secondary-fixed": "#45fec9",
+        "tertiary-fixed-dim": "#cdbdff",
+        "secondary-fixed-dim": "#00e1ae",
+        "secondary": "#45fec9",
+        "on-error": "#690005",
+        "on-tertiary-container": "#2f0084",
+        "on-secondary": "#003829",
+        "on-primary-fixed-variant": "#004f58",
+        "on-primary": "#00363d",
+        "secondary-container": "#00e1ae",
+        "tertiary": "#cdbdff",
+        "error-container": "#93000a",
+        "on-primary-container": "#002f35",
+        "primary-container": "#009fb2",
+        "error": "#ffb4ab",
+        "inverse-primary": "#006875",
+        "primary-fixed-dim": "#00daf3",
+        "surface": "#10141a",
+        "background": "#10141a",
+        "inverse-on-surface": "#2d3137",
+        "on-error-container": "#ffdad6",
+        "outline": "#8b90a0",
+        "surface-container-high": "#262a31"
+      },
+      fontFamily: {
+        "headline": ["Manrope", "sans-serif"],
+        "body": ["Inter", "sans-serif"],
+        "label": ["Space Grotesk", "sans-serif"]
+      },
+      borderRadius: { "DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries')
+  ],
+}

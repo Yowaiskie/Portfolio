@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .glass-nav {
+        background: rgba(16, 20, 26, 0.4);
+        backdrop-filter: blur(20px);
+    }
+
+    .hero-glow {
+        background: radial-gradient(circle at center, rgba(0, 218, 243, 0.15) 0%, transparent 70%);
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+}
